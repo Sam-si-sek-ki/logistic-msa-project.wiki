@@ -1,6 +1,6 @@
 ## 🛠️ **트러블슈팅 위키**
 
-### **상황1: `@CreatedBy`, `@LastModifiedBy` 등이 작동하지 않는 문제**
+### **`@CreatedBy`, `@LastModifiedBy` 등이 작동하지 않는 문제**
 
 ---
 
